@@ -54,6 +54,8 @@ def fetch_timeseries(start_date, end_date):
         "timeseries",
         start_date=start_date,
         end_date=end_date,
+        currency=CURRENCY,
+        unit=UNIT,
     )
 
 def fetch_latest():
@@ -81,7 +83,7 @@ def save_json(data, filename):
 
 if __name__ == "__main__":
     # Mengambil data historis sejak 1 Januari 2026
-    start = date(2026, 1, 1)
+    start = date(2026, 12, 1)
     end = date.today() - timedelta(days=1)
 
     print("Mengambil data historis...")
